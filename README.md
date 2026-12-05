@@ -7,5 +7,5 @@ TA slides and exam review materials prepared for students in **ECON 13000 (*Intr
 | File | Topic | Key Coverage |
 | :--- | :--- | :--- |
 | [01-money-banking-fed-balance-sheet.pdf](./01-money-banking-fed-balance-sheet.pdf) | What is Money? | Monetary aggregates, commodity vs. fiat money, fractional reserve banking, money multiplier, and Fed oeprations (QE, QT, TGA) |
-| [02-term-structure-yield-curve-inflation.pdf](./02-term-structure-yield-curve-inflation.pdf) | Term Structure, Yield Curves & Inflation | Expectations Hypothesis and term premia, yield curve shapes, real vs. nominal rates, loanable funds, and contango/backwardation |
+| [02-term-structure-yield-curve-inflation.pdf](./02-term-structure-yield-curve-inflation.pdf) | Term Structure, Risk & Inflation | Expectations Hypothesis and term premia, yield curve shapes, real vs. nominal rates, loanable funds, and contango/backwardation |
 | [03-midterm-review-equations-frameworks.pdf](./03-midterm-review-equations-frameworks.pdf) | Exam Study Guide & Worked Examples | Core equations (TVM, bond pricing/YTM, Fisher, EH), closed vs. small/large open-economy loanable funds graphs, and step-by-step problem templates |
