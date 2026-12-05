@@ -1,6 +1,6 @@
 ## Recitation Decks & Study Guide used as a Money and Banking TA (Winter 2026)
 
-Examples of TA slides and exam review materials prepared for students in **ECON 13000 (*Introduction to Money and Banking*)** at the University of Chicago. 
+TA slides and exam review materials prepared for students in **ECON 13000 (*Introduction to Money and Banking*)** at the University of Chicago. 
 
 ## Contents
 
